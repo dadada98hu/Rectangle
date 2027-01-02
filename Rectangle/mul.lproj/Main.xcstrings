@@ -892,6 +892,12 @@
             "state" : "translated",
             "value" : "重复执行移动或半屏操作时，窗口会移到下一个显示器，而不是循环½、⅔、⅓大小。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若重複執行移動或半螢幕動作，視窗會移至下一個顯示器，而非切換為 ½、⅔、⅓ 大小。"
+          }
         }
       }
     },
@@ -6894,6 +6900,12 @@
             "state" : "translated",
             "value" : "与 macOS 窗口平铺功能冲突"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "與 macOS 視窗並排功能衝突"
+          }
         }
       }
     },
@@ -8185,6 +8197,12 @@
             "state" : "translated",
             "value" : "在 macOS 中禁用"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 macOS 中停用"
+          }
         }
       }
     },
@@ -8280,6 +8298,12 @@
             "state" : "translated",
             "value" : "在 Rectangle 中禁用"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Rectangle 中停用"
+          }
         }
       }
     },
@@ -8371,6 +8395,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "忽略"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "忽略"
@@ -8851,6 +8881,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在 Rectangle 和 macOS 中都启用了拖移窗口至屏幕边缘实现平铺。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rectangle 和 macOS 都已啟用拖移視窗至螢幕邊緣來並排視窗的功能。"
           }
         }
       }
@@ -9492,6 +9528,12 @@
             "state" : "translated",
             "value" : "八等分"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "八等分"
+          }
         }
       }
     },
@@ -9580,6 +9622,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "额外快捷键"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "額外快速鍵"
           }
         }
       }
@@ -15523,6 +15571,12 @@
             "state" : "translated",
             "value" : "增加宽度"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "增加寬度"
+          }
         }
       }
     },
@@ -16874,6 +16928,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "九等分"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "九等分"
@@ -21582,6 +21642,12 @@
             "state" : "translated",
             "value" : "十六等分"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "十六等分"
+          }
         }
       }
     },
@@ -22039,6 +22105,12 @@
             "state" : "translated",
             "value" : "减少宽度"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "減少寬度"
+          }
         }
       }
     },
@@ -22362,6 +22434,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重复执行向左或向右命令时在显示器间循环"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重複執行向左或向右指令時循環切換顯示器"
           }
         }
       }
@@ -22834,6 +22912,12 @@
             "state" : "translated",
             "value" : "按列平铺窗口"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "以直欄並排視窗"
+          }
         }
       }
     },
@@ -22923,6 +23007,12 @@
             "state" : "translated",
             "value" : "按行平铺窗口"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "以橫列並排視窗"
+          }
         }
       }
     },
@@ -22999,6 +23089,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "平铺"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "視窗並排"
           }
         }
       }
@@ -23095,6 +23191,12 @@
             "state" : "translated",
             "value" : "macOS 中的窗口平铺功能已被禁用"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 的視窗並排功能已停用"
+          }
         }
       }
     },
@@ -23177,6 +23279,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rectangle 中的窗口平铺功能已被禁用"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rectangle 的視窗並排功能已停用"
           }
         }
       }
@@ -23423,6 +23531,12 @@
             "state" : "translated",
             "value" : "要调整 macOS 窗口平铺，请前往“系统设置”→“桌面与程序坞”→“窗口”"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若要調整 macOS 的視窗並排設定，請前往 系統設定 → 桌面與 Dock → 視窗"
+          }
         }
       }
     },
@@ -23518,6 +23632,12 @@
             "state" : "translated",
             "value" : "要重新启用，请前往“系统设置”→“桌面与程序坞”→“窗口”"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若要重新啟用此功能，請前往 系統設定 → 桌面與 Dock → 視窗"
+          }
         }
       }
     },
@@ -23600,6 +23720,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS 中的顶部屏幕边缘平铺现已禁用"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 的螢幕頂部邊緣並排功能現已停用"
           }
         }
       }
@@ -23689,6 +23815,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "上／下半屏"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上半／下半"
           }
         }
       }
@@ -23930,6 +24062,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "十二等分"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "十二等分"
@@ -24340,6 +24478,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "有可用更新…"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有可用的更新項目⋯"
           }
         }
       }
@@ -27124,6 +27268,12 @@
             "state" : "translated",
             "value" : "宽度步长（px）"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "寬度增量（px）"
+          }
         }
       }
     },
@@ -27202,6 +27352,12 @@
             "state" : "translated",
             "value" : "无法将窗口缩得更小。\n窗口可能会重叠。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法將視窗縮得更小。\n視窗可能會重疊。"
+          }
         }
       }
     },
@@ -27279,6 +27435,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已达到窗口最小尺寸"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已達到視窗最小尺寸"
           }
         }
       }
